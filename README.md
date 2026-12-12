@@ -77,7 +77,7 @@ The Gangtok mapping area was divided into multiple grids to distribute digitisat
 
 My assigned grid was **Q22**, covering residential structures, road networks, drainage features and different land-cover classes.
 
-![Grid Q22](Images/05_grid_Q22.png)
+![Grid Q22](Images/Grid Q22 extent.png)
 
 ### 5. Topology Validation and Final Digitisation
 
@@ -89,7 +89,7 @@ Topology checks were performed to identify and correct spatial errors, including
 - Overlaps
 - Self-intersections
 
-![Final Digitisation](Images/Full_DigitiZation.png)
+![Final Digitisation](Images/Full_Digitization.png)
 
 ## 💻 Software and Technologies
 
