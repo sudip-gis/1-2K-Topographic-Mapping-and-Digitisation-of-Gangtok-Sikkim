@@ -26,7 +26,7 @@ The mapping area was divided into multiple grids for collaborative digitisation.
 - **Base Data:** High-resolution drone imagery
 - **Parent Initiative:** Naksha Project
 
-![Study Area](images/01_study_area.png)
+![Study Area](Images/Grid Q22 extent.png)
 
 ## 🛰️ Data Sources
 
@@ -34,13 +34,13 @@ The mapping area was divided into multiple grids for collaborative digitisation.
 2. **Geodatabase (GDB):** Structured geodatabases supplied by NIGST Hyderabad, containing predefined feature datasets and feature classes.
 3. **Digitisation Guidelines:** Technical manual defining feature capture standards, attribute schemas, symbology and topology rules.
 
-![Drone Imagery](images/03_drone_imagery.png)
+![Drone Imagery](Images/03_Drone_imagery.png)
 
 ## ⚙️ Project Workflow
 
 The project followed a systematic workflow, starting with drone imagery acquisition and ending with the completion and validation of digitised spatial datasets.
 
-![Project Workflow](Images/Study_Area.png)
+![Project Workflow](Images/Methodologyy.png)
 
 ### 1. Workspace Preparation
 
@@ -61,7 +61,7 @@ The feature categories included:
 - Vegetation and open land.
 - Administrative and boundary features.
 
-![Digitisation Process](images/06_digitisation.png)
+![Digitisation Process](Images/– Active digitisation session for Grid Q22 in ArcGIS.png)
 
 ### 3. Geodatabase Management
 
@@ -69,7 +69,7 @@ Worked with structured geodatabase feature datasets and feature classes.
 
 Managed spatial features and their associated attributes according to the prescribed schema, attribute domains and coded values.
 
-![Geodatabase Structure](images/04_geodatabase_structure.png)
+![Geodatabase Structure](images/GDB.png)
 
 ### 4. Grid-Based Mapping
 
@@ -107,10 +107,6 @@ Topology checks were performed to identify and correct spatial errors, including
 - Gaps
 - Overlaps
 - Self-intersections
-
-The final spatial datasets were checked for attribute consistency and spatial integrity before submission.
-
-![Migration Workflow](images/09_migration_workflow.png)
 
 ![Final Digitisation](images/10_final_digitisation.png)
 
