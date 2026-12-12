@@ -34,7 +34,7 @@ The mapping area was divided into multiple grids for collaborative digitisation.
 2. **Geodatabase (GDB):** Structured geodatabases supplied by NIGST Hyderabad, containing predefined feature datasets and feature classes.
 3. **Digitisation Guidelines:** Technical manual defining feature capture standards, attribute schemas, symbology and topology rules.
 
-![Drone Imagery](Images/03_Drone_imagery.png)
+![Drone Imagery](Images/Drone_imagery.png)
 
 ## ⚙️ Project Workflow
 
