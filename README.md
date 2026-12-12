@@ -40,7 +40,7 @@ The mapping area was divided into multiple grids for collaborative digitisation.
 
 The project followed a systematic workflow, starting with drone imagery acquisition and ending with the completion and validation of digitised spatial datasets.
 
-![Project Workflow](images/02_project_workflow.png)
+![Project Workflow](Images/Study_Area.png)
 
 ### 1. Workspace Preparation
 
