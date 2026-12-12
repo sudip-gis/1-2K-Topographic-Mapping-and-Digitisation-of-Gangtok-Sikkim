@@ -40,7 +40,7 @@ The mapping area was divided into multiple grids for collaborative digitisation.
 
 The project followed a systematic workflow, starting with drone imagery acquisition and ending with the completion and validation of digitised spatial datasets.
 
-![Project Workflow](Images/Methodologyy.png)
+![Project Workflow](Images/Gangtok Topographic Mapping Workflow.png)
 
 ### 1. Workspace Preparation
 
@@ -69,7 +69,7 @@ Worked with structured geodatabase feature datasets and feature classes.
 
 Managed spatial features and their associated attributes according to the prescribed schema, attribute domains and coded values.
 
-![Geodatabase Structure](images/GDB.png)
+![Geodatabase Structure](Images/GDB.png)
 
 ### 4. Grid-Based Mapping
 
@@ -77,28 +77,9 @@ The Gangtok mapping area was divided into multiple grids to distribute digitisat
 
 My assigned grid was **Q22**, covering residential structures, road networks, drainage features and different land-cover classes.
 
-![Grid Q22](images/05_grid_Q22.png)
+![Grid Q22](Images/05_grid_Q22.png)
 
-### 5. Geodatabase Schema Migration (Version 1 to Version 2)
-
-During the project, the geodatabase schema was revised by NIGST Hyderabad.
-
-The updated Version 2 schema introduced modifications to feature class names, attribute fields, domain values and feature dataset organisation.
-
-To accommodate these changes, a Python-based migration approach using ArcPy was adopted.
-
-The migration process involved:
-
-1. Reading existing digitised features from Version 1 feature classes.
-2. Mapping old attribute fields and domain values to their corresponding Version 2 equivalents.
-3. Transferring the transformed features into the target Version 2 feature classes.
-4. Validating migrated features through attribute checks and spatial verification.
-
-![Version 2 Schema](images/07_schema_version2.png)
-
-![ArcPy Migration Code](images/08_arcpy_migration_code.png)
-
-### 6. Topology Validation and Final Digitisation
+### 5. Topology Validation and Final Digitisation
 
 After migrating to Version 2, digitisation of Grid Q22 was completed using the updated schema.
 
@@ -108,7 +89,7 @@ Topology checks were performed to identify and correct spatial errors, including
 - Overlaps
 - Self-intersections
 
-![Final Digitisation](images/10_final_digitisation.png)
+![Final Digitisation](Images/Full_DigitiZation.png)
 
 ## 💻 Software and Technologies
 
