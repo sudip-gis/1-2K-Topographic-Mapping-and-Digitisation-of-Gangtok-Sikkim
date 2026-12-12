@@ -1,6 +1,6 @@
 # 1:2K Topographic Mapping and Digitisation of Gangtok, Sikkim
 
-![Gangtok Study Area](images/01_study_area.png)
+![Gangtok Study Area](Images/Study_Area.png.png)
 
 ## 📌 Project Overview
 
